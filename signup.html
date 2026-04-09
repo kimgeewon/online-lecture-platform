@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>온라인 강의 플랫폼 - 회원가입</title>
+
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+  </head>
+  <body>
+    <!-- header -->
+    <app-header show-auth-link="signup" show-search="false"></app-header>
+
+    <section class="auth-section">
+      <div class="inner">
+        <div class="auth-container">
+          <h1>회원가입</h1>
+          <form id="signupForm" class="auth-form" novalidate>
+            <div class="form-group">
+              <label for="email">이름</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                autocomplete="name"
+                placeholder="이름을 입력하세요"
+                required
+              />
+
+              <div class="form-error" id="nameError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">이메일</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="example@example.com"
+                required
+              />
+
+              <div class="form-error" id="emailError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="password">비밀번호</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="8자 이상 입력하세요"
+                autocomplete="new-password"
+                required
+                minlength="8"
+              />
+
+              <div class="form-error" id="passwordError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="passwordConfirm">비밀번호 확인</label>
+              <input
+                type="password"
+                id="passwordConfirm"
+                name="passwordConfirm"
+                placeholder="비밀번호를 다시 입력하세요"
+                autocomplete="new-password"
+                required
+              />
+
+              <div class="form-error" id="passwordConfirmError"></div>
+            </div>
+
+            <div class="form-group">
+              <label for="role">수강생</label>
+              <select name="role" id="role" required>
+                <option value="student">수강생</option>
+                <option value="instructor">강사</option>
+              </select>
+
+              <!-- <label for="student">수강생</label>
+       <input type="radio" value="student" name="role" id="student" />
+       <label for="instructor">강사</label>
+       <input type="radio" value="instructor" name="role" id="instructor" /> -->
+
+              <div class="form-error" id="roleError"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block">
+              회원가입
+            </button>
+          </form>
+
+          <div class="auth-footer">
+            <p>이미 계정이 있으신가요? <a href="login.html">로그인</a></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- footer -->
+
+    <!-- javascript -->
+    <script type="module" src="js/app.js" data-page="signup"></script>
+  </body>
+</html>

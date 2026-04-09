@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>온라인 강의 플랫폼 - 홈</title>
+
+    <!-- Link Swiper's CSS -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+    />
+    <link rel="stylesheet" href="styles/reset.css" />
+    <link rel="stylesheet" href="styles/variables.css" />
+    <link rel="stylesheet" href="styles/style.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/responsive.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <!-- header section -->
+      <app-header></app-header>
+
+      <!-- hero section -->
+      <section class="hero-section">
+        <div class="inner">
+          <div class="hero-section-title">
+            <div class="hero-title">
+              <div class="title">
+                <h1>
+                  내일을 위한 배움, <br />
+                  <span>오늘 시작하세요!</span>
+                </h1>
+              </div>
+              <div class="sub-title">
+                <span>
+                  최고의 강사진이 제공하는 실무 중심 커리큘럼! 지금 바로
+                  수강하고! <br />
+                  커리어를 성장시키세요!
+                </span>
+              </div>
+            </div>
+            <div class="cta-btn-list">
+              <a href="courses.html" class="cta-lecture">강의 둘러보기</a>
+              <a href="signup.html" class="cta-signup">무료로 시작하기</a>
+            </div>
+          </div>
+
+          <!-- swiper -->
+          <div class="hero-carousel">
+            <div class="swiper hero-swiper">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <img src="assets/images/banner-1.png" alt="배너 이미지" />
+                  <div class="banner-title">
+                    <h3>체계적인 로드맵</h3>
+                    <p>목표 달성을 위한 확실한 길잡이</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/images/banner-2.png" alt="배너 이미지" />
+                  <div class="banner-title">
+                    <h3>실무 중심 커리큘럼</h3>
+                    <p>현장에서 바로 슬 수 있는 실전 지식</p>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <img src="assets/images/banner-3.png" alt="배너 이미지" />
+                  <div class="banner-title">
+                    <h3>전문가 강의</h3>
+                    <p>업계 최고의 강사진과 함께하는 학습</p>
+                  </div>
+                </div>
+              </div>
+              <div class="controls-wrap">
+                <div class="custom-pagination"></div>
+
+                <div class="controls">
+                  <div class="prev-btn">
+                    <i class="fa-solid fa-chevron-left"></i>
+                  </div>
+                  <div class="play-pause">
+                    <i class="fa-solid fa-pause"></i>
+                    <!-- <i class="fa-solid fa-play"></i> -->
+                  </div>
+                  <div class="next-btn">
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- category section -->
+      <section class="categoires">
+        <div class="inner">
+          <ul>
+            <li>
+              <a href="#">
+                <img src="assets/icons/all.png" alt="전체보기" />
+                <h3>전체 보기</h3>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img src="assets/icons/code.png" alt="프로그래밍" />
+                <h3>프로그래밍</h3>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img src="assets/icons/design.png" alt="디자인" />
+                <h3>디자인</h3>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img src="assets/icons/marketing.png" alt="마케팅" />
+                <h3>마케팅</h3>
+              </a>
+            </li>
+            <li>
+              <a href="#">
+                <img src="assets/icons/more.png" alt="기타" />
+                <h3>기타</h3>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- popular section -->
+      <section class="popular">
+        <div class="inner">
+          <div class="section-title">
+            <h2>인기 강의</h2>
+            <p>수강생들이 가장 많이 선택한 베스트셀러</p>
+          </div>
+          <div class="popular-courses swiper-container">
+            <div class="swiper courses-swiper" id="popularCoursesSwiper">
+              <div class="swiper-wrapper" id="popularCourses">
+                <!-- 강의 카드가 동적으로 추가 -->
+              </div>
+            </div>
+
+            <button
+              class="swiper-nav-btn swiper-nav-prev popular-prev"
+              aria-label="이전"
+            >
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button
+              class="swiper-nav-btn swiper-nav-next popular-next"
+              aria-label="다음"
+            >
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- new section -->
+      <section class="new">
+        <div class="inner">
+          <div class="section-title">
+            <h2>신규 강의</h2>
+            <p>따끈따끈한 최신 트렌드를 만나보세요</p>
+          </div>
+          <div class="new-courses">
+            <!-- 강의 카드가 동적으로 추가 -->
+          </div>
+        </div>
+      </section>
+
+      <!-- footer section -->
+      <footer class="footer">
+        <div class="inner">
+          <div class="footer-content">
+            <div class="footer-section">
+              <h3>회사정보</h3>
+              <p>온라인 강의 플랫폼</p>
+              <p>
+                EduEdu는 누구나 쉽게 배우고 설장할 수 있는 온라인 교육
+                플랫폼입니다.
+              </p>
+            </div>
+            <div class="footer-section">
+              <h3>고객센터</h3>
+              <p>
+                <span class="footer-label">전화: </span>
+                <a href="tel:1588-0000" class="footer-link">1588-0000</a>
+              </p>
+              <p>
+                <span class="footer-label">이메일: </span>
+                <a href="mailto:support@eduedu.com" class="footer-link">
+                  support@eduedu.com
+                </a>
+              </p>
+            </div>
+          </div>
+          <div class="footer-bottom">
+            <p class="copyright">Copyright 2026 EduEdu. All rights reserved.</p>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- javaScript -->
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- fontawesome -->
+    <script
+      src="https://kit.fontawesome.com/db5e6485bd.js"
+      crossorigin="anonymous"
+    ></script>
+    <!-- js -->
+    <script type="module" src="js/app.js" data-page="main"></script>
+  </body>
+</html>
